@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Docforge AI Assistant</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="sidebar">
+            <div class="logo">
+                <h1>📄 Docforge</h1>
+                <p>AI Document Assistant</p>
+            </div>
+            
+            <div class="upload-section">
+                <h3>Upload Documents</h3>
+                <div class="upload-area" id="uploadArea">
+                    <input type="file" id="fileInput" accept=".pdf" style="display: none;">
+                    <p>Click or drag PDF here</p>
+                </div>
+                <button class="btn-upload" id="uploadBtn">Choose File</button>
+                <div id="uploadStatus" class="status-message"></div>
+            </div>
+
+            <div class="documents-section">
+                <h3>Documents</h3>
+                <div id="documentsList" class="documents-list">
+                    <p class="empty-state">No documents yet</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="chat-section">
+            <div class="chat-header">
+                <h2>Ask Questions</h2>
+                <p id="docCount" class="doc-count">0 documents indexed</p>
+            </div>
+
+            <div class="chat-messages" id="chatMessages">
+                <div class="message bot-message">
+                    <p>👋 Hello! Upload a PDF document and ask me questions about its content.</p>
+                </div>
+            </div>
+
+            <div class="chat-input-section">
+                <form id="chatForm" class="chat-form">
+                    <input 
+                        type="text" 
+                        id="questionInput" 
+                        placeholder="Ask a question about your documents..."
+                        autocomplete="off"
+                    >
+                    <button type="submit" class="btn-send">Send</button>
+                </form>
+                <div class="form-options">
+                    <label>
+                        <input type="number" id="topK" value="5" min="1" max="20">
+                        Results
+                    </label>
+                </div>
+            </div>
+        </div>
+
+        <div class="search-section">
+            <div class="search-header">
+                <h3>Search Results</h3>
+            </div>
+            <form id="searchForm" class="search-form">
+                <input 
+                    type="text" 
+                    id="searchInput" 
+                    placeholder="Search documents..."
+                    autocomplete="off"
+                >
+                <button type="submit" class="btn-search">Search</button>
+            </form>
+            <div class="search-results" id="searchResults">
+                <p class="empty-state">No search results</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="/js/app.js?v=1"></script>
+</body>
+</html>

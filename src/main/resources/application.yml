@@ -1,0 +1,38 @@
+spring:
+  application:
+    name: docforge-ai-assistant
+  datasource:
+    url: ${SPRING_DATASOURCE_URL:jdbc:postgresql://localhost:5432/docforge}
+    username: ${SPRING_DATASOURCE_USERNAME:docforge}
+    password: ${SPRING_DATASOURCE_PASSWORD:docforge}
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    open-in-view: false
+    properties:
+      hibernate:
+        format_sql: true
+  servlet:
+    multipart:
+      max-file-size: 25MB
+      max-request-size: 25MB
+
+server:
+  port: 8080
+
+assistant:
+  ai:
+    openai:
+      apiKey: ${OPENAI_API_KEY:your-api-key-here}
+      chatModel: gpt-4o-mini
+      embeddingModel: text-embedding-3-small
+      temperature: 0.2
+  ingestion:
+    chunk-size: 1200
+    chunk-overlap: 200
+    default-top-k: 5
+
+logging:
+  level:
+    com.docforge.assistant: INFO
+
