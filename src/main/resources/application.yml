@@ -23,9 +23,9 @@ server:
 assistant:
   ai:
     openai:
-      apiKey: ${OPENAI_API_KEY:your-api-key-here}
-      chatModel: gpt-4o-mini
-      embeddingModel: text-embedding-3-small
+      api-key: ${OPENAI_API_KEY:}
+      chat-model: ${OPENAI_CHAT_MODEL:gpt-4o-mini}
+      embedding-model: ${OPENAI_EMBEDDING_MODEL:text-embedding-3-small}
       temperature: 0.2
   ingestion:
     chunk-size: 1200
@@ -35,4 +35,3 @@ assistant:
 logging:
   level:
     com.docforge.assistant: INFO
-

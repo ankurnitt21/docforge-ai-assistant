@@ -84,7 +84,18 @@ The application provides an intuitive three-panel interface:
 **Access at:** http://localhost:8080
 
 ---
+## 📚 Documentation
 
+For detailed information, see:
+
+| Document | Purpose |
+|----------|---------|
+| [ARCHITECTURE.md](docs/ARCHITECTURE.md) | System design, workflows, and component overview |
+| [SETUP.md](docs/SETUP.md) | Installation and configuration guide |
+| [API.md](docs/API.md) | REST API endpoint documentation |
+| [CONTRIBUTING.md](CONTRIBUTING.md) | Guidelines for contributing to the project |
+
+---
 ## �🏗️ Architecture
 
 The system follows a classic three-tier architecture:
@@ -362,9 +373,26 @@ docforge-ai-assistant/
 │       ├── css/style.css
 │       └── js/app.js
 │
+├── docs/                                # Documentation
+│   ├── ARCHITECTURE.md                  # System design & workflows
+│   ├── SETUP.md                         # Installation guide
+│   └── API.md                           # API documentation
+│
+├── sample-data/                         # Sample documents for testing
+│   └── README.md
+│
+├── scripts/                             # Utility scripts
+│   ├── build.sh                         # Unix/macOS build script
+│   ├── build.bat                        # Windows build script
+│   ├── run.sh                           # Unix/macOS run script
+│   └── run.bat                          # Windows run script
+│
 ├── pom.xml                              # Maven dependencies
 ├── Dockerfile                           # Container image
 ├── docker-compose.yml                   # Local environment
+├── .env.example                         # Environment template
+├── .gitignore                           # Git ignore rules
+├── CONTRIBUTING.md                      # Contribution guidelines
 └── README.md                            # This file
 `
 

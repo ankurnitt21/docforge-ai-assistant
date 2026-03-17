@@ -1,6 +1,89 @@
+# Build outputs
 /target/
+*.jar
+*.war
+*.zip
+*.tar.gz
+build/
+dist/
+
+# Maven
+.mvn/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+.flattened-pom.xml
+*.releaseBackup
+
+# IDE
 /.idea/
 /.vscode/
 *.iml
-*.log
+*.ipr
+*.iws
+.DS_Store
+*.swp
+*.swo
+*~
+
+# Environment
 .env
+.env.local
+.env.*.local
+
+# Logs
+*.log
+logs/
+*.log.*
+*.out
+
+# Database
+*.db
+*.sqlite
+tmp/
+
+# IDE specific
+.classpath
+.project
+.settings/
+bin/
+*.sublime-project
+*.sublime-workspace
+
+# Package managers
+.npm/
+node_modules/
+
+# OS
+.DS_Store
+Thumbs.db
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+
+# Java
+*.class
+*.ctxt
+.mtj.tmp/
+.classpath
+.factorypath
+.c9/
+*.cover
+*.jks
+*.keystore
+
+# Runtime
+tmp/
+temp/
+cache/
+
+# Test coverage
+/coverage/
+/.tests/
+jacoco.exec
+
