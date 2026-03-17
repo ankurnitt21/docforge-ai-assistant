@@ -319,38 +319,45 @@ Response: 200 OK
 
 ## 📁 Project Structure
 
-`
+```
 docforge-ai-assistant/
-├── src/main/java/com/docforge/assistant/
-│   ├── config/                          # Spring beans & configuration
-│   │   ├── AiConfiguration.java        # OpenAI model beans
-│   │   ├── AiProperties.java           # @ConfigurationProperties
-│   │   └── WebConfiguration.java       # CORS setup
+│
+├── 📂 src/main/java/com/docforge/assistant/
+│   ├── 📂 config/                    # Spring beans & configuration
+│   │   ├── AiConfiguration.java
+│   │   ├── AiProperties.java
+│   │   └── WebConfiguration.java
 │   │
-│   ├── controller/                      # REST endpoints
+│   ├── 📂 controller/                # REST endpoints
 │   │   ├── DocumentController.java
 │   │   ├── QuestionController.java
 │   │   └── SearchController.java
 │   │
-│   ├── service/                         # Business logic
+│   ├── 📂 service/                   # Business logic
 │   │   ├── DocumentIngestionService.java
-│   │   ├── EmbeddingService.java
-│   │   ├── QuestionAnsweringService.java
-│   │   ├── SemanticSearchService.java
-│   │   ├── TextChunkingService.java
 │   │   ├── TextExtractionService.java
-│   │   └── impl/                        # Implementations
+│   │   ├── TextChunkingService.java
+│   │   ├── EmbeddingService.java
+│   │   ├── SemanticSearchService.java
+│   │   ├── QuestionAnsweringService.java
+│   │   └── 📂 impl/                  # Service implementations
+│   │       ├── DocumentIngestionServiceImpl.java
+│   │       ├── TextExtractionServiceImpl.java
+│   │       ├── TextChunkingServiceImpl.java
+│   │       ├── EmbeddingServiceImpl.java
+│   │       ├── SemanticSearchServiceImpl.java
+│   │       └── QuestionAnsweringServiceImpl.java
 │   │
-│   ├── repository/                      # Data access
+│   ├── 📂 repository/                # Data access layer
 │   │   ├── DocumentRepository.java
 │   │   ├── DocumentChunkVectorRepository.java
 │   │   └── ChunkEmbeddingPayload.java
 │   │
-│   ├── entity/                          # JPA entities
+│   ├── 📂 entity/                    # JPA entities
 │   │   ├── DocumentEntity.java
 │   │   └── SourceType.java
 │   │
-│   ├── dto/                             # Data transfer objects
+│   ├── 📂 dto/                       # Data transfer objects
 │   │   ├── DocumentResponse.java
 │   │   ├── QuestionRequest.java
 │   │   ├── QuestionResponse.java
@@ -358,43 +365,45 @@ docforge-ai-assistant/
 │   │   ├── SearchRequest.java
 │   │   └── SearchResponse.java
 │   │
-│   ├── exception/                       # Error handling
+│   ├── 📂 exception/                 # Error handling
 │   │   ├── ApiExceptionHandler.java
 │   │   └── DocumentProcessingException.java
 │   │
-│   └── DocforgeAiAssistantApplication.java  # Main entry point
+│   └── DocforgeAiAssistantApplication.java
 │
-├── src/main/resources/
-│   ├── application.yml                  # Configuration
-│   ├── db/migration/
-│   │   └── V1__init_pgvector.sql        # Flyway migration
-│   └── static/                          # Web UI
+├── 📂 src/main/resources/
+│   ├── application.yml
+│   ├── 📂 db/migration/
+│   │   └── V1__init_pgvector.sql
+│   └── 📂 static/                    # Web UI
 │       ├── index.html
-│       ├── css/style.css
-│       └── js/app.js
+│       ├── 📂 css/
+│       │   └── style.css
+│       └── 📂 js/
+│           └── app.js
 │
-├── docs/                                # Documentation
-│   ├── ARCHITECTURE.md                  # System design & workflows
-│   ├── SETUP.md                         # Installation guide
-│   └── API.md                           # API documentation
+├── 📂 docs/                          # Documentation
+│   ├── ARCHITECTURE.md               # System design & workflows
+│   ├── SETUP.md                      # Installation & configuration
+│   └── API.md                        # REST API documentation
 │
-├── sample-data/                         # Sample documents for testing
+├── 📂 sample-data/                   # Sample documents for testing
 │   └── README.md
 │
-├── scripts/                             # Utility scripts
-│   ├── build.sh                         # Unix/macOS build script
-│   ├── build.bat                        # Windows build script
-│   ├── run.sh                           # Unix/macOS run script
-│   └── run.bat                          # Windows run script
+├── 📂 scripts/                       # Utility scripts
+│   ├── build.sh                      # Unix/macOS build
+│   ├── build.bat                     # Windows build
+│   ├── run.sh                        # Unix/macOS run
+│   └── run.bat                       # Windows run
 │
-├── pom.xml                              # Maven dependencies
-├── Dockerfile                           # Container image
-├── docker-compose.yml                   # Local environment
-├── .env.example                         # Environment template
-├── .gitignore                           # Git ignore rules
-├── CONTRIBUTING.md                      # Contribution guidelines
-└── README.md                            # This file
-`
+├── pom.xml                           # Maven dependencies
+├── Dockerfile                        # Container image definition
+├── docker-compose.yml                # Multi-container setup
+├── .env.example                      # Environment template
+├── .gitignore                        # Git ignore rules
+├── CONTRIBUTING.md                   # Contribution guidelines
+└── README.md                         # This file
+```
 
 ---
 
